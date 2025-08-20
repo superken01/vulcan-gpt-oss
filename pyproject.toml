@@ -1,0 +1,12 @@
+[project]
+name = "vulcan-gpt-oss"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "deepteam>=0.2.3",
+    "litellm>=1.75.8",
+    "datasets",
+    "openai-agents>=0.2.8",
+]
